@@ -7,8 +7,6 @@ using namespace std;
 /**
  * Routines for managing Bit class and for reading/write Bits within EncodedData
  * objects to a stream.  The public interface is provided in bits.h header file.
- * You do not need to revew the implementation details in this file but are welcome
- * to take a peek if you're curious.
  */
 
 Bit::Bit(int value) {

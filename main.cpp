@@ -12,11 +12,6 @@ using namespace std;
 
 void huffmanConsoleProgram();
 
-/*
- * You are free to edit the main in any way that works
- * for your testing/debugging purposes.
- * We will supply our own main() during grading.
- */
 int main() {
     if (runSimpleTests(SELECTED_TESTS)) {
         return 0;
@@ -38,7 +33,7 @@ int main() {
  * Sets up the output console and explains the program to the user.
  */
 void intro() {
-    cout << "Welcome to CS106B Shrink-It!" << endl;
+    cout << "Welcome to Shrink-It!" << endl;
     cout << "This program uses the Huffman coding algorithm for compression." << endl;
     cout << "Any type of file can be encoded using a Huffman code." << endl;
     cout << "Decompressing the result will faithfully reproduce the original." << endl;

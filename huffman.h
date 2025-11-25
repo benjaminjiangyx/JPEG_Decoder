@@ -6,9 +6,6 @@
 #include <string>
 
 
-// Required prototypes
-// Your function implementations must match these without changes
-
 void deallocateTree(EncodingTreeNode* t);
 EncodingTreeNode* buildHuffmanTree(std::string messageText);
 

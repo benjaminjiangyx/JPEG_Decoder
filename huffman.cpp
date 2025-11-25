@@ -3,8 +3,6 @@
 #include "huffman.h"
 #include "map.h"
 #include "vector.h"
-#include "priorityqueue.h"
-#include "strlib.h"
 #include "SimpleTest.h"  // IWYU pragma: keep (needed to quiet spurious warning)
 using namespace std;
 

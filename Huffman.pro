@@ -148,4 +148,5 @@ FOUND ~= s|[a-z A-Z 0-9 _.+-]||   # yes, spaces ok, limited punctuation, $ % & a
 }
 
 DISTFILES += \
-    .gitignore
+    .gitignore \
+    README.md
