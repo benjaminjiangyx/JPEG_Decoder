@@ -1,0 +1,19 @@
+# Build folders
+build-*/
+cmake-build-*/
+
+# Qt Creator user settings
+*.user
+
+# Compiled binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.app
+*.a
+*.so
+
+# Generated files
+Makefile*
+*.pro.user*
